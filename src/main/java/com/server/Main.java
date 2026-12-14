@@ -2,9 +2,11 @@ package com.server;
 
 import com.server.comms.WebsocketContainer;
 import com.server.data.DatabaseManager;
+import com.server.jooq.tables.Robot;
+
+import java.util.List;
 
 public class Main {
-
     static void main() {
         new Main().init();
     }

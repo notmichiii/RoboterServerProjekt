@@ -2,6 +2,7 @@ package com.server.data;
 
 import com.server.jooq.Tables;
 import com.server.jooq.tables.Basis;
+import com.server.jooq.tables.Robot;
 import com.zaxxer.hikari.HikariConfig;
 import com.zaxxer.hikari.HikariDataSource;
 import org.jooq.DSLContext;
@@ -33,5 +34,9 @@ public class DatabaseManager {
 
     public List<Basis> getBase() {
         return dsl.selectFrom(Tables.BASIS).fetchInto(Basis.class);
+    }
+
+    public List<Robot> getRobot() {
+        return dsl.selectFrom(Tables.ROBOT_).fetchInto(Robot.class);
     }
 }
