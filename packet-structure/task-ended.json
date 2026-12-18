@@ -1,0 +1,7 @@
+{
+  "timestamp": 34546456,
+  "robot_id": 1,
+  "type": "task-ended",
+  "success": true,
+  "task_id": 2
+}

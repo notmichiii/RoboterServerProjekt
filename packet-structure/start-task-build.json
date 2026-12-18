@@ -1,0 +1,9 @@
+{
+  "start-time": 34546456,
+  "type": "start-task",
+  "task-id": 4,
+  "task-type": "build",
+  "object-type": "factory|storage",
+  "x": 3,
+  "y": 2
+}
